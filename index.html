@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prince Amoafo - Full-Stack Developer with 6 live production apps and 23+ GitHub stars. Next.js 16, React 19, TypeScript specialist based in Ghana.">
+    <title>Prince Amoafo - Full-Stack Developer | 23+ GitHub Stars</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">PA</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link cta-btn">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-down">
+                    <span class="badge-dot"></span>
+                    Available for Remote Work
+                </div>
+
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    Hi, I'm <span class="gradient-text">Prince Amoafo</span>
+                </h1>
+
+                <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Full-Stack Developer & Digital Entrepreneur
+                </h2>
+
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                    Building production-ready applications with <strong>Next.js 16</strong>, <strong>React 19</strong>, and <strong>TypeScript</strong>.
+                    <br>
+                    <span class="highlight-stats">6 Live Apps • 23+ GitHub Stars • 3 Custom Domains</span>
+                </p>
+
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#projects" class="btn-primary">
+                        <span>View Live Apps</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Let's Talk</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                    <div class="stat-card">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Live Production Apps</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">23+</div>
+                        <div class="stat-label">GitHub Stars</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Custom Domains</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="600">
+                <div class="floating-card card-1">
+                    <div class="card-icon">⭐</div>
+                    <div class="card-text">18 Stars on Captiv8</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">🚀</div>
+                    <div class="card-text">captiv8s.com</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">💰</div>
+                    <div class="card-text">Crypto + Mobile Money</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <div class="profile-card">
+                            <div class="profile-header">
+                                <div class="profile-avatar">PA</div>
+                                <div class="profile-info">
+                                    <h3>Prince Amoafo</h3>
+                                    <p>Full-Stack Developer</p>
+                                </div>
+                            </div>
+                            <div class="profile-stats">
+                                <div class="profile-stat">
+                                    <span class="stat-value">23+</span>
+                                    <span class="stat-label">GitHub Stars</span>
+                                </div>
+                                <div class="profile-stat">
+                                    <span class="stat-value">5+</span>
+                                    <span class="stat-label">Forks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content" data-aos="fade-left">
+                    <div class="about-text">
+                        <p class="lead">
+                            I'm a <strong>Full-Stack Developer</strong> and <strong>Digital Entrepreneur</strong> with a Bachelor's in Computer Science
+                            from University of Cape Coast (CGPA: 3.1/4.0). I build and deploy complete production platforms across
+                            <strong>FinTech, E-Commerce, and DeFi</strong> sectors.
+                        </p>
+
+                        <p>
+                            I've built <strong class="highlight">6 live production applications</strong> with <strong>3 custom domains</strong>
+                            featuring crypto payment integration (USDT/ETH/BTC), mobile money (MTN/Vodafone/AirtelTigo),
+                            Three.js 3D graphics, and real-time dashboards.
+                        </p>
+
+                        <p>
+                            My GitHub portfolio has earned <strong class="highlight">23+ stars</strong> and <strong>5+ forks</strong>,
+                            with my flagship project <strong>Captiv8</strong> receiving <strong>18 stars</strong> from the developer community
+                            for production-grade code quality.
+                        </p>
+
+                        <div class="tech-highlight">
+                            <div class="tech-badge">Next.js 16</div>
+                            <div class="tech-badge">React 19</div>
+                            <div class="tech-badge">TypeScript 5.9</div>
+                            <div class="tech-badge">Supabase</div>
+                            <div class="tech-badge">Firebase</div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta">
+                        <a href="output/prince-amoafo-cv.pdf" download class="btn-download">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 12.5V3.75M10 12.5L6.875 9.375M10 12.5L13.125 9.375M16.875 12.5V14.375C16.875 15.4105 16.0355 16.25 15 16.25H5C3.96447 16.25 3.125 15.4105 3.125 14.375V12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                        <a href="https://github.com/meekmill24" target="_blank" class="btn-outline">
+                            <span>View GitHub</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 5L35 12.5V27.5L20 35L5 27.5V12.5L20 5Z" stroke="url(#gradient1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="5" y1="5" x2="35" y2="35">
+                                    <stop stop-color="#0ea5e9"/>
+                                    <stop offset="1" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <ul>
+                        <li>Next.js 16 (App Router)</li>
+                        <li>React 19 (Server Components)</li>
+                        <li>TypeScript 5.9</li>
+                        <li>Tailwind CSS 4</li>
+                        <li>Framer Motion</li>
+                        <li>Three.js & GSAP</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="6" y="6" width="28" height="28" rx="4" stroke="url(#gradient2)" stroke-width="2"/>
+                            <path d="M14 20H26M20 14V26" stroke="url(#gradient2)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="6" y1="6" x2="34" y2="34">
+                                    <stop stop-color="#10b981"/>
+                                    <stop offset="1" stop-color="#06b6d4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Backend & Database</h3>
+                    <ul>
+                        <li>Supabase (PostgreSQL)</li>
+                        <li>Firebase (Auth + DB)</li>
+                        <li>MySQL, PHPMyAdmin</li>
+                        <li>Row-Level Security (RLS)</li>
+                        <li>Real-time Subscriptions</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="12" stroke="url(#gradient3)" stroke-width="2"/>
+                            <path d="M20 8V20L28 24" stroke="url(#gradient3)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient3" x1="8" y1="8" x2="32" y2="32">
+                                    <stop stop-color="#f59e0b"/>
+                                    <stop offset="1" stop-color="#ef4444"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Payment Integration</h3>
+                    <ul>
+                        <li>Crypto (USDT/ETH/BTC)</li>
+                        <li>Mobile Money (MTN/Vodafone)</li>
+                        <li>Payment Gateway APIs</li>
+                        <li>Multi-Currency Support</li>
+                        <li>Secure Transactions</li>
+                        <li>Wallet Integration</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M10 10L20 5L30 10L20 15L10 10Z" stroke="url(#gradient4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M10 20L20 15V25L10 30V20Z" stroke="url(#gradient4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M30 20L20 15V25L30 30V20Z" stroke="url(#gradient4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="gradient4" x1="10" y1="5" x2="30" y2="35">
+                                    <stop stop-color="#8b5cf6"/>
+                                    <stop offset="1" stop-color="#ec4899"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Deployment & DevOps</h3>
+                    <ul>
+                        <li>Vercel (Production)</li>
+                        <li>GitHub Pages</li>
+                        <li>Custom Domain Setup</li>
+                        <li>SSL/HTTPS Config</li>
+                        <li>CDN Distribution</li>
+                        <li>CI/CD Workflows</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Live Production Applications</h2>
+                <p class="section-subtitle">6 deployed platforms • 23+ GitHub stars • 3 custom domains</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Featured Project: Captiv8 -->
+            <div class="featured-project" data-aos="fade-up">
+                <div class="project-badges">
+                    <span class="badge live">LIVE</span>
+                    <span class="badge stars">⭐ 18 STARS</span>
+                    <span class="badge domain">CUSTOM .COM</span>
+                </div>
+
+                <div class="project-content">
+                    <div class="project-info">
+                        <h3 class="project-title">🎯 Captiv8</h3>
+                        <p class="project-subtitle">Institutional Marketplace Platform</p>
+                        <p class="project-description">
+                            Production-grade decentralized marketplace with institutional architecture.
+                            Features real-time dashboards, 6-tier VIP system, Row-Level Security (RLS),
+                            and AES-256 encryption. Built with Next.js 16 App Router and Server Components.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Next.js 16</span>
+                            <span>React 19</span>
+                            <span>TypeScript 5.9</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                        </div>
+
+                        <div class="project-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-icon">⭐</span>
+                                <span>18 stars, 3 forks - Highest validation</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-icon">🔒</span>
+                                <span>Enterprise-grade security (RLS + AES-256)</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-icon">⚡</span>
+                                <span>Real-time updates with Supabase subscriptions</span>
+                            </div>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://captiv8s.com" target="_blank" class="btn-project live">
+                                <span>View Live App</span>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M15 10.625L10 15.625L5 10.625" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M10 3.125V15.625" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/meekmill24/meekmill24" target="_blank" class="btn-project code">
+                                <span>View Code (18★ 3🔱)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-glow"></div>
+                            <div class="mockup-content">
+                                <div class="browser-bar">
+                                    <div class="browser-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                    <div class="browser-url">captiv8s.com</div>
+                                </div>
+                                <div class="mockup-screen">
+                                    <div class="screen-content">
+                                        <div class="content-row">
+                                            <div class="content-box"></div>
+                                            <div class="content-box"></div>
+                                        </div>
+                                        <div class="content-row">
+                                            <div class="content-box large"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Simple Money -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-badges">
+                        <span class="badge live">LIVE</span>
+                        <span class="badge stars">⭐ 3 · 🔱 2</span>
+                    </div>
+                    <h4>💰 Simple Money</h4>
+                    <p class="card-tag">FinTech Platform</p>
+                    <p class="card-description">
+                        FinTech platform with crypto (USDT/ETH/BTC) and mobile money integration.
+                        6-tier VIP system, real-time financial dashboard.
+                    </p>
+                    <div class="card-tech">
+                        <span>TypeScript</span>
+                        <span>Next.js</span>
+                        <span>Firebase</span>
+                        <span>Crypto APIs</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://simplemoneys.com" target="_blank" class="link-btn">
+                            View Live →
+                        </a>
+                        <a href="https://github.com/meekmill24/simple-money" target="_blank" class="link-btn">
+                            Code (3★)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- OBIBINI CASUAL -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-badges">
+                        <span class="badge live">LIVE</span>
+                        <span class="badge special">THREE.JS 3D</span>
+                    </div>
+                    <h4>👕 OBIBINI CASUAL</h4>
+                    <p class="card-tag">E-Commerce Platform</p>
+                    <p class="card-description">
+                        Ghana-first streetwear e-commerce with Three.js 3D graphics.
+                        GSAP animations, mobile money payments.
+                    </p>
+                    <div class="card-tech">
+                        <span>Three.js</span>
+                        <span>GSAP</span>
+                        <span>Next.js</span>
+                        <span>Mobile Money</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://obibini-casual.vercel.app" target="_blank" class="link-btn">
+                            View Live →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- NodeFlow -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-badges">
+                        <span class="badge live">LIVE</span>
+                        <span class="badge stars">⭐ 2</span>
+                    </div>
+                    <h4>🔄 NodeFlow</h4>
+                    <p class="card-tag">DeFi Dashboard</p>
+                    <p class="card-description">
+                        DeFi investment platform with institutional-grade dashboard.
+                        Real-time financial metrics, node management system.
+                    </p>
+                    <div class="card-tech">
+                        <span>Next.js</span>
+                        <span>TypeScript</span>
+                        <span>Financial APIs</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://nodeflow-xi.vercel.app" target="_blank" class="link-btn">
+                            View Live →
+                        </a>
+                        <a href="https://github.com/meekmill24/nodeflow" target="_blank" class="link-btn">
+                            Code (2★)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Global Unlock Nexus -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-badges">
+                        <span class="badge live">LIVE</span>
+                    </div>
+                    <h4>🌍 Global Unlock Nexus</h4>
+                    <p class="card-tag">Web Application</p>
+                    <p class="card-description">
+                        Deployed on Lovable platform. Multi-platform deployment experience.
+                    </p>
+                    <div class="card-tech">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Lovable</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://preview--global-unlock-nexus.lovable.app" target="_blank" class="link-btn">
+                            View Live →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Seaslogisticsexpress -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+                    <h4>🚚 Seaslogisticsexpress</h4>
+                    <p class="card-tag">Logistics Website</p>
+                    <p class="card-description">
+                        Professional business website showcasing logistics services.
+                    </p>
+                    <div class="card-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/meekmill24/Seaslogisticsexpress" target="_blank" class="link-btn">
+                            View Code →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- UCC Job Search -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-badges">
+                        <span class="badge special">TEAM LEADER</span>
+                    </div>
+                    <h4>🎯 UCC Job Search App</h4>
+                    <p class="card-tag">Academic Project</p>
+                    <p class="card-description">
+                        Led team of 3. Built job search platform supporting 500+ listings,
+                        1,000+ profiles. 95% positive feedback.
+                    </p>
+                    <div class="card-tech">
+                        <span>Figma</span>
+                        <span>PHPMyAdmin</span>
+                        <span>HTML/CSS/JS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-subtitle">
+                    Available for remote Full-Stack Developer, Next.js Developer, or React Engineer roles
+                </p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M3 8L10.89 13.26C11.17 13.43 11.32 13.51 11.49 13.54C11.64 13.57 11.79 13.57 11.94 13.54C12.11 13.51 12.26 13.43 12.54 13.26L20.43 8M5.4 19H18.6C19.92 19 20.58 19 21.09 18.73C21.54 18.49 21.91 18.12 22.15 17.67C22.42 17.16 22.42 16.5 22.42 15.18V8.82C22.42 7.5 22.42 6.84 22.15 6.33C21.91 5.88 21.54 5.51 21.09 5.27C20.58 5 19.92 5 18.6 5H5.4C4.08 5 3.42 5 2.91 5.27C2.46 5.51 2.09 5.88 1.85 6.33C1.58 6.84 1.58 7.5 1.58 8.82V15.18C1.58 16.5 1.58 17.16 1.85 17.67C2.09 18.12 2.46 18.49 2.91 18.73C3.42 19 4.08 19 5.4 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>amoafop08@gmail.com</p>
+                    <a href="mailto:amoafop08@gmail.com" class="contact-link">Send Email →</a>
+                </div>
+
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 4H9L11 9L8.5 10.5C9.57096 12.6715 11.3285 14.429 13.5 15.5L15 13L20 15V19C20 19.5304 19.7893 20.0391 19.4142 20.4142C19.0391 20.7893 18.5304 21 18 21C14.0993 20.763 10.4202 19.1065 7.65683 16.3432C4.8935 13.5798 3.23705 9.90074 3 6C3 5.46957 3.21071 4.96086 3.58579 4.58579C3.96086 4.21071 4.46957 4 5 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+233 54 761 5671</p>
+                    <a href="tel:+233547615671" class="contact-link">Call Now →</a>
+                </div>
+
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M16 8C16 9.06087 15.5786 10.0783 14.8284 10.8284C14.0783 11.5786 13.0609 12 12 12C10.9391 12 9.92172 11.5786 9.17157 10.8284C8.42143 10.0783 8 9.06087 8 8C8 6.93913 8.42143 5.92172 9.17157 5.17157C9.92172 4.42143 10.9391 4 12 4C13.0609 4 14.0783 4.42143 14.8284 5.17157C15.5786 5.92172 16 6.93913 16 8ZM16 8V16M20 8C20 8.79565 19.6839 9.55871 19.1213 10.1213C18.5587 10.6839 17.7956 11 17 11H16M4 8C4 8.79565 4.31607 9.55871 4.87868 10.1213C5.44129 10.6839 6.20435 11 7 11H8M8 16V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>prince-amoafo</p>
+                    <a href="https://linkedin.com/in/prince-amoafo-03b9b7192" target="_blank" class="contact-link">Connect →</a>
+                </div>
+
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 0C5.37 0 0 5.37 0 12C0 17.31 3.435 21.795 8.205 23.385C8.805 23.49 9.03 23.13 9.03 22.815C9.03 22.53 9.015 21.585 9.015 20.58C6 21.135 5.22 19.845 4.98 19.17C4.845 18.825 4.26 17.76 3.75 17.475C3.33 17.25 2.73 16.695 3.735 16.68C4.68 16.665 5.355 17.55 5.58 17.91C6.66 19.725 8.385 19.215 9.075 18.9C9.18 18.12 9.495 17.595 9.84 17.295C7.17 16.995 4.38 15.96 4.38 11.37C4.38 10.065 4.845 8.985 5.61 8.145C5.49 7.845 5.07 6.615 5.73 4.965C5.73 4.965 6.735 4.65 9.03 6.195C9.99 5.925 11.01 5.79 12.03 5.79C13.05 5.79 14.07 5.925 15.03 6.195C17.325 4.635 18.33 4.965 18.33 4.965C18.99 6.615 18.57 7.845 18.45 8.145C19.215 8.985 19.68 10.05 19.68 11.37C19.68 15.975 16.875 16.995 14.205 17.295C14.64 17.67 15.015 18.39 15.015 19.515C15.015 21.12 15 22.41 15 22.815C15 23.13 15.225 23.505 15.825 23.385C18.2072 22.5807 20.2772 21.0497 21.7437 19.0074C23.2101 16.965 23.9993 14.5143 24 12C24 5.37 18.63 0 12 0Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>23+ stars, 5+ forks</p>
+                    <a href="https://github.com/meekmill24" target="_blank" class="contact-link">View Profile →</a>
+                </div>
+            </div>
+
+            <div class="contact-cta" data-aos="fade-up" data-aos-delay="500">
+                <a href="output/prince-amoafo-cv.pdf" download class="btn-primary large">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 12.5V3.75M10 12.5L6.875 9.375M10 12.5L13.125 9.375M16.875 12.5V14.375C16.875 15.4105 16.0355 16.25 15 16.25H5C3.96447 16.25 3.125 15.4105 3.125 14.375V12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Download Full CV</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Prince Amoafo</h3>
+                <p>Full-Stack Developer • 6 Live Apps • 23+ GitHub Stars</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/meekmill24" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/prince-amoafo-03b9b7192" target="_blank">LinkedIn</a>
+                <a href="mailto:amoafop08@gmail.com">Email</a>
+            </div>
+            <p class="footer-copyright">
+                © 2024 Prince Amoafo. Built with passion and Next.js.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
